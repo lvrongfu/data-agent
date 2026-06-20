@@ -1,0 +1,58 @@
+# Python virtual environment
+.venv/
+
+# HuggingFace accelerate cache
+.accelerate/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Logs
+logs/
+*.log
+
+# Frontend dependencies
+node_modules/
+
+# Frontend build output
+dist-ssr/
+
+# Application config with secrets (use .example.yaml as template)
+conf/app_config.yaml
+
+# Environment files (may contain secrets)
+.env
+.env.*
+!.env.example
+
+# OS generated files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Claude Code settings (user-specific)
+.claude/
+
+# Docker volumes / data
+docker/**/data/
+
+# Large model files (download separately, don't store in git)
+docker/embedding/
